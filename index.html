@@ -560,11 +560,16 @@
                     showSection('noSection5');
                     resetNoButton();
                 }, 100);
-            } else if (noCount >= 6) {
+            } else if (noCount === 6) {
                 setTimeout(() => {
                     showSection('noSection6');
                     resetNoButton();
                 }, 100);
+            } else if (noCount >= 7) {
+                // Remove No button and show taunting message
+                noBtn.style.display = 'none';
+                mainHeading.innerHTML = 'Ab Naa kr k dikhao tum Beta G 😏😎❤️';
+                resetNoButton();
             }
         }
 
