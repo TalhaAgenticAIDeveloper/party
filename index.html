@@ -176,8 +176,8 @@
 
         /* Response Images */
         .response-image {
-            width: clamp(120px, 40vw, 250px);
-            max-height: 35vh;
+            width: clamp(200px, 70vw, 300px);
+            max-height: 40vh;
             object-fit: contain;
             border-radius: 20px;
             margin-bottom: 15px;
@@ -276,6 +276,19 @@
             }
         }
 
+        /* Mobile devices */
+        @media (max-width: 768px) {
+            .response-image {
+                width: 80vw;
+                max-width: 320px;
+                max-height: 45vh;
+            }
+            
+            .message {
+                font-size: clamp(1rem, 4vw, 1.2rem);
+            }
+        }
+
         /* Extra small devices */
         @media (max-width: 400px) {
             .buttons-container {
@@ -285,6 +298,12 @@
             .btn {
                 width: 80%;
                 max-width: 200px;
+            }
+            
+            .response-image {
+                width: 85vw;
+                max-width: 280px;
+                max-height: 40vh;
             }
         }
     </style>
